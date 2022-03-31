@@ -39,6 +39,15 @@ Voor de opdracht wordt gebruik gemaakt van npm-packages, hierbij heb ik de volge
 ![2022-03-31 (6)](https://user-images.githubusercontent.com/97689634/161106581-d36babcc-4bc3-4258-a7b0-e7fa08b6da2b.png)
 ![2022-03-31 (8)](https://user-images.githubusercontent.com/97689634/161109731-aa60dfc8-14fd-47c2-ab9b-3424020e0698.png)
 
+## Pages
+* Voor een gebruiksvriendelijke website wil ik mijn server opdelen in pages. Dit doe ik met **partials** en de handlebars functie. 
+* In de partials-folder heb ik in de header template 3 linkjes. (foto 1)
+* In views is index.html verdeeld onder 3 templates: de home, about en album.handlebars. (foto 2)
+* De routes hiervan zijn aangeroepen in main.js (foto 3)
+* Met de header worden de linkjes gekoppeld aan de pages. 
+1. ![2022-03-31 (10)](https://user-images.githubusercontent.com/97689634/161151025-f8487d66-6020-43b6-857b-674f5326fc1c.png)
+1. ![2022-03-31 (11)](https://user-images.githubusercontent.com/97689634/161151175-9c3686cb-59d9-45cb-a246-66f0b01b843f.png)
+1. ![2022-03-31 (9)](https://user-images.githubusercontent.com/97689634/161149303-347c7348-7685-4895-9252-ad3a59eb14a3.png)
 
 # Resources
 - https://caniuse.com/
