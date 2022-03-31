@@ -19,8 +19,34 @@ In HTML. linkjes aangemaakt voor de belangrijkste pages zodat die makkelijk te b
 - Album-page (waar de client zijn/haar foto's en video's kan droppen)
 ![2022-03-31 (4)](https://user-images.githubusercontent.com/97689634/161044014-cf28eb2e-8393-4c0f-8a88-b1b77ac40a4e.png)
 
+## npm-packages
+Voor de opdracht wordt gebruik gemaakt van npm-packages, hierbij heb ik de volgende items gedownload:
+* npm init-y | j-son package
+* node dotenv
+* node-express
+* node-express handlebars
+* node-bodyparser
+* node-fs filereader
+* node-multer
+* (ps: Om gebruik te maken van de 'import'-functie moet in package.json "type":module worden aangegeven
+![2022-03-31 (7)](https://user-images.githubusercontent.com/97689634/161107951-586212fc-a337-4405-b596-dfb31ddd06e6.png)
+
+## Side renderen met Node
+* **node-handlebars** is een node-module die een template engine is. Deze kijkt Dynamisch naar mijn content (mappen)
+* Index.html-file heb ik veranderd naar **index.handlebars**. Zodat de template engine het mapje kan vinden. 
+* **node-express** wordt gebruikt om CSS en JS bestanden aan de client side uit te lezen.
+* met node-dotenv worden variabelen geladen vanuit .env-file naar .env process.env. Deze variables worden niet weergeven in github. Handig voor wachtwoorden en andere keys. In de file zit mijn **port** variabele.
+![2022-03-31 (6)](https://user-images.githubusercontent.com/97689634/161106581-d36babcc-4bc3-4258-a7b0-e7fa08b6da2b.png)
+![2022-03-31 (8)](https://user-images.githubusercontent.com/97689634/161109731-aa60dfc8-14fd-47c2-ab9b-3424020e0698.png)
+
+
 # Resources
 - https://caniuse.com/
 - https://html5test.com/
 - https://css3test.com/
 - https://kangax.github.io/compat-table/es6/
+- https://www.npmjs.com/package/express
+- https://www.npmjs.com/package/express-handlebars
+- https://www.npmjs.com/package/body-parser
+- https://www.npmjs.com/package/filereader
+- https://www.npmjs.com/package/multer
