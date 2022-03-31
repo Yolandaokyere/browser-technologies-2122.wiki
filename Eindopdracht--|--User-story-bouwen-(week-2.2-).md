@@ -49,6 +49,15 @@ Voor de opdracht wordt gebruik gemaakt van npm-packages, hierbij heb ik de volge
 1. ![2022-03-31 (11)](https://user-images.githubusercontent.com/97689634/161151175-9c3686cb-59d9-45cb-a246-66f0b01b843f.png)
 1. ![2022-03-31 (9)](https://user-images.githubusercontent.com/97689634/161154741-862e05d1-eba7-4b46-85eb-55a74f55d0ab.png)
 
+## Images uploaden
+* m.b.v. mnr. Roberts college de volgende code geschreven voor het uploaden en bewaren in een file van de afbeeldingen. (foto 1)
+* Deze worden lokaal opgeslagen in de public/uploads. (foto 2)
+Zie het eindresultaat voor vandaag. (foto 3)
+1. ![2022-04-01](https://user-images.githubusercontent.com/97689634/161164073-cbd0a624-1f7e-4762-b239-0d17ba817525.png)
+1. ![2022-04-01 (1)](https://user-images.githubusercontent.com/97689634/161164438-3d13a89f-6cb0-4534-80bc-7cc369e4674e.png)
+1. ![ezgif com-gif-maker (4)](https://user-images.githubusercontent.com/97689634/161165156-be153395-d334-49ac-9007-0ae622ccb434.gif)
+
+
 # Resources
 - https://caniuse.com/
 - https://html5test.com/
