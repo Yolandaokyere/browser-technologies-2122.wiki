@@ -45,9 +45,9 @@ Voor de opdracht wordt gebruik gemaakt van npm-packages, hierbij heb ik de volge
 * In views is index.html verdeeld onder 3 templates: de home, about en album.handlebars. (foto 2)
 * De routes hiervan zijn aangeroepen in main.js (foto 3)
 * Met de header worden de linkjes gekoppeld aan de pages. 
-1. ![2022-03-31 (12)](https://user-images.githubusercontent.com/97689634/161152355-e3fd5752-935a-440f-937a-660ae1433084.png)
+1. ![2022-03-31 (10)](https://user-images.githubusercontent.com/97689634/161154676-aaf52872-8e0e-43c6-8ec8-3ad8abe545d7.png)
 1. ![2022-03-31 (11)](https://user-images.githubusercontent.com/97689634/161151175-9c3686cb-59d9-45cb-a246-66f0b01b843f.png)
-1. ![2022-03-31 (13)](https://user-images.githubusercontent.com/97689634/161152561-390f5de5-4f8e-45f8-95e8-5008740feb28.png)
+1. ![2022-03-31 (9)](https://user-images.githubusercontent.com/97689634/161154741-862e05d1-eba7-4b46-85eb-55a74f55d0ab.png)
 
 # Resources
 - https://caniuse.com/
