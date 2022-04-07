@@ -12,7 +12,7 @@
 
 # Browsers
 De 3 browsers die ik voor mijn project ga onderzoeken zijn:
-1. Internet Explorer 8
+1. Internet Explorer 6
 2. AOL
 3. Opera 
 
